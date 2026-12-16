@@ -2,8 +2,8 @@
 # workflow (publish-direct) fills version and sha256 and commits it to the
 # tap. Change anything else here, never in the tap.
 cask "nuxfon" do
-  version "1.2.2"
-  sha256 "50aea58d6ceeba6c3cac8ab73913d603f81998b7d8eaeb5dd01918bb61961efb"
+  version "1.2.3"
+  sha256 "f7dbc81659de1982b75faa5e23f4ec260739355c9cbb3d182f5b965c0a64f811"
 
   url "https://apt.team-nifty.com/downloads/nuxfon/nuxfon-#{version}-macos.zip"
   name "nuxfon"
