@@ -2,8 +2,8 @@
 # release workflow (publish-direct) fills version and sha256 and commits it
 # to the tap. Change anything else here, never in the tap.
 cask "nuxhelp-app" do
-  version "0.8.2"
-  sha256 "1a85a446c6e51081cd2584461567413efc464890c239be896c786c9ead6f5605"
+  version "0.8.3"
+  sha256 "16c8d5b74f9950fa03cb13e886576595e854935fc7c79f634b319191753071c8"
 
   url "https://apt.team-nifty.com/downloads/nuxhelp/nuxhelp-#{version}-macos.dmg"
   name "nuxhelp"
