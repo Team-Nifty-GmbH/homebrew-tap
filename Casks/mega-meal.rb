@@ -2,8 +2,8 @@
 # workflow (publish-direct) fills version and sha256 and commits it to the
 # tap. Change anything else here, never in the tap.
 cask "mega-meal" do
-  version "1.20.0"
-  sha256 "359ba9cf102d0a4fa80361f617e7cd78fdd7345ab48f6260e68433ee4b76f1f4"
+  version "1.20.1"
+  sha256 "415101700de65da7376b3d36402b7b4939b1b640c95717b2d6d50fa7516d412b"
 
   url "https://apt.team-nifty.com/downloads/mega-meal/mega-meal-#{version}-macos.zip"
   name "Mega Meal"
