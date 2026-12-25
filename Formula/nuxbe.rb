@@ -4,28 +4,28 @@
 class Nuxbe < Formula
   desc "Command line for nuxbe / Flux ERP instances"
   homepage "https://github.com/Team-Nifty-GmbH/nuxbe-cli"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
-  base = "https://github.com/Team-Nifty-GmbH/nuxbe-cli/releases/download/v0.1.1/nuxbe_0.1.1"
+  base = "https://github.com/Team-Nifty-GmbH/nuxbe-cli/releases/download/v0.1.2/nuxbe_0.1.2"
   on_macos do
     on_arm do
       url "#{base}_darwin_arm64.tar.gz"
-      sha256 "6d19ae0eedde783be691348c9ec931a4a27dac12774d489977747e77133ae331"
+      sha256 "bc9e96d342cc1551cb80792e8149cd90dddbaea8747601c04a9835ffea927b5b"
     end
     on_intel do
       url "#{base}_darwin_amd64.tar.gz"
-      sha256 "0a7e3e94d975e49959c51e65deeb6f3c31d2f54655b40912e96fa2ba1c7e2867"
+      sha256 "b5aeb5be88280b749b4d92766b2118e92ef60000f9255f3ed5155835c4dff423"
     end
   end
   on_linux do
     on_arm do
       url "#{base}_linux_arm64.tar.gz"
-      sha256 "a5458fe47bbba8f74c04e7efce39e75e7947f54891614f83cb7f6e96a5b55505"
+      sha256 "780d0d6e3920e05e2934da2861ade9da4971d516398273ed00aed22fd4ab77c7"
     end
     on_intel do
       url "#{base}_linux_amd64.tar.gz"
-      sha256 "b2653f5d4b73e24ec28010fb48537950bc7543ca44942a4e658e2a837282b87a"
+      sha256 "92fa5795499404db8708f40d9a45b58a0c9fec8235e72d79b9138bea39cf25f7"
     end
   end
 
