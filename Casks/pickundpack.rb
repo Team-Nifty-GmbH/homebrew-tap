@@ -3,8 +3,8 @@
 # fills version and sha256 and commits it to the tap. Change anything else
 # here, never in the tap.
 cask "pickundpack" do
-  version "1.17.1"
-  sha256 "5c3e382b58ad2749d9af5dc060dc9b98f77f9f50baaf79dbe1c07f5fd269c1fa"
+  version "1.18.0"
+  sha256 "3df58a75d22e76b597ba466588fc88c6835f0e92008b5c73b84cdd42fb74beae"
 
   url "https://apt.team-nifty.com/downloads/pickundpack/pickundpack-#{version}-macos.zip"
   name "Pick & Pack"
