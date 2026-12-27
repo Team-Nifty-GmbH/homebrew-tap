@@ -4,27 +4,27 @@
 class Nuxhelp < Formula
   desc "Connect to machines running the nuxhelp app"
   homepage "https://team-nifty.com"
-  version "0.8.8"
+  version "0.8.9"
 
-  base = "https://apt.team-nifty.com/downloads/nuxhelp-cli/nuxhelp-cli-0.8.8"
+  base = "https://apt.team-nifty.com/downloads/nuxhelp-cli/nuxhelp-cli-0.8.9"
   on_macos do
     on_arm do
       url "#{base}-darwin-arm64.tar.gz"
-      sha256 "a8569d32c3277ff6378270ccc350a0f44c0bf724c385eb033720e1e641874f28"
+      sha256 "f4c99c6a3194ec84c0b3a87feaaf27e5626468f56fb70fb9ac38622dabf85780"
     end
     on_intel do
       url "#{base}-darwin-amd64.tar.gz"
-      sha256 "ec379853cbe117284c6dced5141c7ef14b066681a7c9c6752f58f43c64211076"
+      sha256 "fec7bed2d348cad8942b9664d1a205dbf863cea024b5d333e9894a621e49156b"
     end
   end
   on_linux do
     on_arm do
       url "#{base}-linux-arm64.tar.gz"
-      sha256 "33f06a711cceace9284ac288fe1dc89009cc9b76234cf7d2a2f25a440c7c2e5a"
+      sha256 "d238ab095f01336bb332b6d367427e0da672e8a81b1c41e8051dd3fb8bbec3af"
     end
     on_intel do
       url "#{base}-linux-amd64.tar.gz"
-      sha256 "6913453d76af851339b2e4ce75444171fa869146f639b183ce39fd8c3acd3fc7"
+      sha256 "a4d35a53c67db143469643a8d002f167ce4fa372f90a58c25a2ea730b4390d48"
     end
   end
 
