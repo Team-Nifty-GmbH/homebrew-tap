@@ -2,8 +2,8 @@
 # mobile-release.yml (publish-direct) fills version and sha256 and commits it
 # to the tap. Change anything else here, never in the tap.
 cask "nuxbe-pos" do
-  version "1.24.0"
-  sha256 "2214c119955803fe24eae62b5cbb0301cb154d9155331ad208e3f06587c185d9"
+  version "1.25.0"
+  sha256 "024b56aaaba4620cdd0ecd64eb50a50ff431cbd7421c883b9f7bc165c4a95438"
 
   url "https://apt.team-nifty.com/downloads/nuxbe-pos/nuxbe-pos-#{version}-macos.zip"
   name "Nuxbe PoS"
